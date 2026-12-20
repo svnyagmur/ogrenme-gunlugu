@@ -4,5 +4,5 @@ Bu günlükte ders ve çalışma süreçlerimde yeni öğrendiğim konuları kı
 
 ## Notlar
 
-|20.12.2026| öğrenme | Not dosyası |
+|Tarih| Konu | Not dosyası |
 |---|---|---|
