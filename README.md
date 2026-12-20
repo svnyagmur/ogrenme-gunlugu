@@ -5,4 +5,4 @@ Bu günlükte ders ve çalışma süreçlerimde yeni öğrendiğim konuları kı
 ## Notlar
 
 |Tarih| Konu | Not dosyası |
-|---|---|---|
+| 20.12.2026 | Python'da Listeler | [listeler/liste.md](listeler/liste.md) |
